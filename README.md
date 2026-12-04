@@ -10,6 +10,8 @@
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=aY69V2XGmKg"><b>▶ Watch the showcase video on YouTube</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://redmorrow.com/products/redm-ped-scale"><b>Escrow version on redmorrow.com</b></a>
 </p>
 
 Character stature for RedM. Players step into a fitting, slide a tailor's tape
