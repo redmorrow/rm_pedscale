@@ -2,6 +2,16 @@
 
 **Author:** [RedMorrow](https://redmorrow.com/) · **Version:** 1.0.0
 
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=aY69V2XGmKg">
+    <img src="https://redmorrow.com/img/1280/2e83411be0c091d36a599b8384c582240a2216af.webp.webp" alt="RM Ped Scale - watch the showcase video" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=aY69V2XGmKg"><b>▶ Watch the showcase video on YouTube</b></a>
+</p>
+
 Character stature for RedM. Players step into a fitting, slide a tailor's tape
 and watch their character grow taller or shorter live, framed by a full-body
 camera with a measuring rule drawn beside them. The result is saved per
