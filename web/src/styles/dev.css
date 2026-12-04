@@ -1,0 +1,18 @@
+/* Browser preview only (npm run dev) */
+
+.dev-stage body {
+  background:
+    radial-gradient(40% 55% at 33% 58%, rgba(110, 96, 80, .35), transparent 70%),
+    linear-gradient(180deg, #3a3936 0%, #272521 55%, #181613 100%);
+}
+.dev-stage #rmps-root::before {
+  content: '';
+  position: fixed;
+  left: calc(33% - 34px);
+  bottom: 14vh;
+  width: 68px;
+  height: 62vh;
+  border-radius: 34px 34px 10px 10px;
+  background: linear-gradient(180deg, #14110e, #0a0807);
+  opacity: .85;
+}
